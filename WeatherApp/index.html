@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="/PROJECT/WeatherApp/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body id="body">
+    <div class="container">
+        <h1 class="app-title">
+            Weather App <br>
+            <span class="byline">By Prakash</span>
+        </h1>
+        <form id="locationForm" class="form">
+            <input type="text" id="locationInput" class="input" placeholder="Enter location" required />
+            <button type="submit" class="btn"><i class="fas fa-search-location"></i> Get Weather</button>
+        </form>
+        <div id="weatherCard" class="weather-card hidden">
+            <h2 id="locationName"><i class="fas fa-map-marker-alt"></i></h2>
+            <p id="temperature"><i class="fas fa-thermometer-half"></i></p>
+            <p id="condition"><i class="fas fa-cloud-sun"></i></p>
+            <p id="humidity"><i class="fas fa-tint"></i></p>
+            <p id="wind"><i class="fas fa-wind"></i></p>
+        </div>
+    </div>
+    <script src="/PROJECT/WeatherApp/script.js"></script>
+</body>
+
+</html>

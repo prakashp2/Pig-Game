@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  background: url('https://images.unsplash.com/photo-1581091870622-50d2a0c74e2c?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 2.5rem 3rem;
+  margin: auto;
+  margin-top: 8%;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  z-index: 1;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  outline: none;
+}
+
+.dropdowns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1.5rem;
+}
+
+select {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.arrow {
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: #fff;
+  color: #333;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #eee;
+}
+
+#result {
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Floating Currency Animation */
+.floating-currency {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.floating-currency span {
+  position: absolute;
+  font-size: 2rem;
+  animation: float 10s linear infinite;
+  opacity: 0.5;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(100vh) scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.floating-currency span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.floating-currency span:nth-child(2) { left: 25%; animation-delay: 2s; }
+.floating-currency span:nth-child(3) { left: 40%; animation-delay: 4s; }
+.floating-currency span:nth-child(4) { left: 60%; animation-delay: 1s; }
+.floating-currency span:nth-child(5) { left: 75%; animation-delay: 3s; }
+.floating-currency span:nth-child(6) { left: 85%; animation-delay: 5s; }
+.floating-currency span:nth-child(7) { left: 5%;  animation-delay: 6s; }
+.floating-currency span:nth-child(8) { left: 50%; animation-delay: 7s; }

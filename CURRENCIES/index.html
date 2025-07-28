@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="/PROJECT/CURRENCIES/style.css" />
+</head>
+<body>
+
+  <!-- Floating Currency Symbols -->
+  <div class="floating-currency">
+    <span>💵</span><span>💶</span><span>💷</span><span>💴</span>
+    <span>💰</span><span>💵</span><span>💶</span><span>💷</span>
+  </div>
+
+  <!-- Glassy Container -->
+  <div class="background"></div>
+  <div class="container">
+    <h1>💱 Currency Converter</h1>
+
+    <input type="number" id="amount" placeholder="Enter amount" />
+
+    <div class="dropdowns">
+      <select id="fromCurrency">
+        <option value="INR">🇮🇳 INR</option>
+        <option value="USD">🇺🇸 USD</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="AUD">🇦🇺 AUD</option>
+      </select>
+
+      <span class="arrow">➡️</span>
+
+      <select id="toCurrency">
+        <option value="USD">🇺🇸 USD</option>
+        <option value="INR">🇮🇳 INR</option>
+        <option value="EUR">🇪🇺 EUR</option>
+        <option value="GBP">🇬🇧 GBP</option>
+        <option value="JPY">🇯🇵 JPY</option>
+        <option value="AUD">🇦🇺 AUD</option>
+      </select>
+    </div>
+
+    <button id="convertBtn">Convert</button>
+    <p id="result">Enter amount and choose currencies</p>
+  </div>
+
+  <script src="/PROJECT/CURRENCIES/script.js"></script>
+</body>
+</html>

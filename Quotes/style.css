@@ -1,0 +1,110 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  background: #1f1c2c;
+  perspective: 1000px;
+}
+
+/* 3D Background Glow */
+.bg-layer {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  left: -50%;
+  background: conic-gradient(from 180deg, #fcb69f, #a1c4fd, #ffecd2, #fcb69f);
+  animation: spin 25s linear infinite;
+  z-index: -2;
+  transform: rotateX(30deg);
+  filter: blur(80px);
+}
+
+.bg-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, #ffffff22, #00000088);
+  z-index: -1;
+}
+
+/* Spin animation */
+@keyframes spin {
+  0% { transform: rotateZ(0deg) rotateX(30deg); }
+  100% { transform: rotateZ(360deg) rotateX(30deg); }
+}
+
+/* Container */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+  transform-style: preserve-3d;
+}
+
+/* Title */
+h1 {
+  font-size: 2.8rem;
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.6);
+  margin-bottom: 30px;
+  transform: translateZ(50px);
+}
+
+/* Quote Box with Glass and 3D Float */
+.quote-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 600px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transform: rotateX(10deg) rotateY(5deg) translateZ(40px);
+}
+
+.quote-box:hover {
+  transform: rotateX(0deg) rotateY(0deg) translateZ(60px);
+  box-shadow: 0 25px 80px rgba(255, 255, 255, 0.2);
+}
+
+#quote {
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 20px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.1);
+}
+
+/* Button */
+button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #ff758c, #ff7eb3);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 121, 138, 0.4);
+}
